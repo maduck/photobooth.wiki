@@ -30,19 +30,19 @@
     > `ExecStart=`
     > `ExecStart=-/sbin/agetty --autologin "photobooth" %I`
   * Create file /home/photobooth/.bash_profile, with the following content:
-startx
-Change the file owner to our photobooth user:
-chown photobooth.photobooth /home/photobooth/.bash_profile
-Create a script for executing the photobooth app, named /home/photobooth/start_app.sh, with the following content:
-sleep 5
-# disable screensaver
-xset s off
-# disable energy saving
-xset -dpms
-# start photobooth app
-python photobooth/app.py
-Change the ownership of this script, and make it executable:
-chown photobooth.photobooth /home/photobooth/start_app.sh
-chmod u+x /home/photobooth/start_app.sh
-Create the Xorg autostart file /home/photobooth/.xinitrc, containing just the line
-~/start_app.sh
+    `startx`
+  * Change the file owner to our photobooth user:
+    `chown photobooth.photobooth /home/photobooth/.bash_profile`
+  * Create a script for executing the photobooth app, named /home/photobooth/start_app.sh, with the following content:
+> `sleep 5`
+> `# disable screensaver`
+> `xset s off`
+> `# disable energy saving`
+> `xset -dpms`
+> `# start photobooth app`
+> `python photobooth/booth_app.py`
+  * Change the ownership of this script, and make it executable:
+    * chown photobooth.photobooth /home/photobooth/start_app.sh
+    * chmod u+x /home/photobooth/start_app.sh
+  * Create the Xorg autostart file /home/photobooth/.xinitrc, containing just the line
+    `~/start_app.sh`
