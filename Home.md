@@ -1,9 +1,9 @@
 # Installation
 
 ## Raspberry Pi preparation
-* Download and install Raspbian Jessie lite.
-* Plug in your Raspberry Pi, provide a screen, network and a keyboard, and let it boot.
-* Prepare the system environment:
+1. Download and install Raspbian Jessie lite.
+1. Plug in your Raspberry Pi, provide a screen, network and a keyboard, and let it boot.
+1. Prepare the system environment:
   * Log in with user & password: pi / raspberry. Become super user: `sudo -i`
   * Update the installed packages (including raspy-config) by typing `apt-get update && apt-get upgrade`
   * Edit file /boot/config.txt, and add the following lines:
@@ -20,11 +20,11 @@
     * Choose Expand Filesystem
     * then select Enable camera and hit Enter
     * Go to Finish and choose to reboot.
-* Install application and dependencies from github repository
+1. Install application and dependencies from github repository
   * log in as photobooth
   * Check out software into local folder:
-  * git clone https://github.com/maduck/photobooth.git
-* Set up automatic login and program start
+    `git clone https://github.com/maduck/photobooth.git`
+1. Set up automatic login and program start
   * create file /etc/systemd/system/getty@tty1.service.d/autologin.conf, with the following content:
     `[Service]
     ExecStart=
