@@ -4,7 +4,7 @@
 * Download and install Raspbian Jessie lite.
 * Plug in your Raspberry Pi, provide a screen, network and a keyboard, and let it boot.
 * Prepare the system environment:
-** Log in with user & password: pi / raspberry. Become super user: `sudo -i`
+  * Log in with user & password: pi / raspberry. Become super user: `sudo -i`
 Update the installed packages (including raspy-config) by typing
 `apt-get update && apt-get upgrade`
 Edit file /boot/config.txt, and add the following lines:
